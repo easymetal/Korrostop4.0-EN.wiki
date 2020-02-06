@@ -4,7 +4,7 @@
 1. [Delivered parts](Delivered-parts)
 1. [Features](Features)
 1. [Assembly](Assembly)
-1. [Software and settings](Software and settings)
+1. [Software-and-settings](Software-and-settings)
 
 ### [All Features](All-Features)
 
