@@ -17,7 +17,7 @@ The first steps are the same for **E.KO IONISER 1501 / 1502 / 1503** :
 
 For **E.KO IONISER 1501**:
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1501_small-EN.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1501_small.jpg)
 
 * Screw `C2 – LT connector ½" ET black` into `K3 – 1/2" connection 1`. Please check the seat of the sealing ring of `K3 – 1/2" connection 1`
 * Screw `C1 – LT connector ½" ET black` into `K4 – 1/2" connection 2`. Please check the seat of the sealing ring of `K4 – 1/2" connection 1`
@@ -29,7 +29,7 @@ For **E.KO IONISER 1501**:
 
 For **E.KO IONISER 1502 / 1503**: (the two **connections are reversed** here, compared to 1501)
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1502_small-EN.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1502_small.jpg)
 
 * Screw `C1 – LT coupling ½" ET black` into `K3 – 1/2" connection 1`. Please check the seat of the sealing ring of the `K3 – 1/2" connection 1` 
 * Screw `C2 – LT connector ½" ET black` into `K4 – 1/2" connection 2`. Please check the seat of the sealing ring of `K4 – 1/2" connection 2` 
@@ -49,7 +49,7 @@ The next steps for **E.KO IONISER 1501 / 1502 / 1503** are the same:
 
 To disconnect **Korrostop4.0** from the **E.KO IONISER** press the two **EASY quick couplings** and simultaneously pull the `M1 measuring device Korrostop4.0` away from the **E.KO IONISER**. Never remove the two `C7 3-stage step grommets` before the EASY quick-disconnect couplings have been opened and the `M1 measuring device Korrostop4.0` has been removed. (Water leakage due to flow)
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small-EN.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small.jpg)
 
 # Note:
 * The `M1 - Messgerät Korrostop4.0` measuring device is designed exclusively for operation in conjunction with an  _**E.KO IONISER**_ . The use of `M1 - Messgerät Korrostop4.0` on other deionizing systems is not permitted. If `M1 - Messgerät Korrostop4.0` is operated illicitly in conjunction with third-party products (deionizing systems), license fees will be incurred as subsequently charged costs which are only covered in conjunction with the E.KO IONISER 1501/1502/1503. 
