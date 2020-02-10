@@ -1,6 +1,6 @@
 ### [Home](./)
 
-### [Commissioning](Commissioning)
+### [Installation](Installation)
 1. [Delivered parts](Delivered-parts)
 1. [Features](Features)
 1. [Assembly](Assembly)
