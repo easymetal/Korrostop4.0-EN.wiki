@@ -9,7 +9,7 @@ _The operation of **Korrostop4.0** with other devices is not supported, as this 
 
 # Assembly or connection of **Korrostop4.0**
 The first steps are the same for **E.KO IONISER 1501 / 1502 / 1503** :
-* When the **E.KO IONISER** is **commissioned for the first time**, all the steps in the **E.KO IONISER** operating instructions must be carried out (especially **flushing**) before continuing with the next steps.
+* When the **E.KO IONISER** is **installed for the first time**, all the steps in the **E.KO IONISER** operating instructions must be carried out (especially **flushing**) before continuing with the next steps.
 * Prepare both hose connections: 
   * Place a `white C11 1” flat gasket` in the `C7 – 3-stepped grommet 1" x 25/20/13`.
   * Now put the `C8 – union nut for the stepped grommet` onto the `C7 – 3-stepped grommet 1" x 25/20/13`. Then put the `C9 – hose clamp ¾"` or `C10 – hose clamp ½"`, whichever fits your hose thickness, onto the hose.
@@ -52,8 +52,8 @@ To disconnect **Korrostop4.0** from the **E.KO IONISER** press the two **EASY qu
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/K4-0_Entfernen_small.jpg)
 
 # Note:
-* The `M1 - Messgerät Korrostop4.0` measuring device is designed exclusively for operation in conjunction with an  _**E.KO IONISER**_ . The use of `M1 - Messgerät Korrostop4.0` on other deionizing systems is not permitted. If `M1 - Messgerät Korrostop4.0` is operated illicitly in conjunction with third-party products (deionizing systems), license fees will be incurred as subsequently charged costs which are only covered in conjunction with the E.KO IONISER 1501/1502/1503. 
-* Operating the `M1 - Messgerät Korrostop4.0` measuring device in conjunction with other products (deionizing systems) will render the warranty void.
+* The `M1 - Korrostop4.0 measuring device` is designed exclusively for operation in conjunction with an  _**E.KO IONISER**_ . The use of `M1 - Korrostop4.0 measuring device` on other deionizing systems is not permitted. If `M1 - Korrostop4.0 measuring device` is operated illicitly in conjunction with third-party products (deionizing systems), license fees will be incurred as subsequently charged costs which are only covered in conjunction with the E.KO IONISER 1501/1502/1503. 
+* Operating the `M1 - Korrostop4.0 measuring device` in conjunction with other products (deionizing systems) will render the warranty void.
 * Observe all regulations and internal company rules when handling water and electricity!
 * Water and power connections must always be made by professionals. 
 * All connections must be checked for leaks before operation. Pay particular attention to the seating of the sealing rings of `K3 - 1/2" connection 1` and `K4 - 1/2" connection 2`
