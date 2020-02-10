@@ -24,7 +24,7 @@ Plug-in power supply unit|Frequency|**50/60 Hz**
 PLC connection|Channels|**2** (**potential-free**), electrically isolated, max. 70V/20mA
 PLC connection|Switching element|**Optocoupler ILD213T** _1)_
 PLC connection|Maximale load|**per channel** to **70V/20mA**
-> 1. : Please also refer to the [Datenblatt](https://www.vishay.com/docs/83647/ild205t.pdf)) for the Optocoupler ILD213T 
+> 1. : Please also refer to the [datasheet](https://www.vishay.com/docs/83647/ild205t.pdf)) for the Optocoupler ILD213T 
 
 # Measuring accuracy / measuring range
 Sensor|Unit|Min|Max|Deviation
