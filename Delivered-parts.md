@@ -6,7 +6,7 @@ The standard scope of delivery includes 2 cases: _**Korrostop4.0** Measuring Kit
 ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Measuring-Kit_small.jpg)
 * `M1 - Measuring device Korrostop4.0`
 * `M2 - Plug-in power supply unit` 
-* `M3 - USB stick`dDocumentation and notes
+* `M3 - USB stick`documentation and notes
 
 ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Connect-Kofferset_small.jpg)
 
