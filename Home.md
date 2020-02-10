@@ -10,7 +10,7 @@ Originally designed for industrial use for [water treatment in spark erosion cut
 The combination of the _**E.KO IONISER**_ with _**Korrostop4.0**_ is compatible with all EDM machines (independent of make) and with its many communication channels, offers full integration into your existing company IT. _**Korrostop4.0**_ is the ideal measuring device for perfecting process automation within your company. Also see [**Features**](All-Features).
 
 ## Here you can find information about
-* [The commissioning  of  _**Korrostop4.0**_](Commissioning)
+* [The installation of  _**Korrostop4.0**_](Installation)
 * [Features of _**Korrostop4.0**_](All-features)
 * [The manual of _**Korrostop4.0**_](Manual)
 * [The appendix oft he manual of _**Korrostop4.0**_](APPENDIX)
