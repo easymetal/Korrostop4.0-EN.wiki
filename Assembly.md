@@ -64,7 +64,7 @@ To disconnect **Korrostop4.0** from the **E.KO IONISER** press the two **EASY qu
 * If the housing of the `M1 Korrostop4.0 measuring device` is opened by untrained personnel, the warranty shall be rendered void.
 * Network cable, USB cable and SD card are not included in the delivery.
 * The `M3 USB stick`, as well as USB sticks in general, are not meant to be plugged into the `M1 Korrostop4.0 measuring device`. This can lead to unexpected errors.
-* Route the cable from the `M2 power supply unit` and all hoses to the `Korrostop4.0 M1 measuring device` so that employees do not trip over them. The cable must not be installed together with other cables carrying live voltage.
+* Route the cable from the `M2 power supply unit` and all hoses to the `M1 - Korrostop4.0 measuring device` so that employees do not trip over them. The cable must not be installed together with other cables carrying live voltage.
 * If you notice any malfunctions (e.g. water leakage, mechanical defects in the housing, etc.) do not continue to use Korrostop4.0 under any circumstances. You can continue to operate your machine with the components of the Connect connection kit until the Korrostop4.0 has been replaced.
 
 # Possible faults and causes:
