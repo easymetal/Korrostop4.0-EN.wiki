@@ -12,4 +12,4 @@ Under '2 - Switching between different information', different information can b
 * Boot data
 * File directory of the SD card
 * File directory of the internal file system (EEPROM)
-* File directory of the internal file system (EEPROM)
+* Active tasks and their status
