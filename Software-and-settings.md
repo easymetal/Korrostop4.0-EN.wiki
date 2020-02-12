@@ -9,10 +9,10 @@ Korrostop4.0  offers extensive options and features. Only the most essential ele
 
 # Navigation and the most important screens
 As soon as Korrostop4.0 is connected to power, the program will starts and the boot screen will be displayed. During startup (a process also known as booting), hardware and software components will be tested, and immediately after this, the display will switch to the measurement data display. 
-You can switch between the individual screens via `K5 - touch screen` or `K7 - rotary encoder`. Press the arrows ![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/left.jpg) or ![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/right.jpg) on the screen or turn the rotary encoder.
+You can switch between the individual screens via `K5 - touch screen` or `K7 - rotary encoder`. Press the arrows ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/left.jpg) or ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/right.jpg) on the screen or turn the rotary encoder.
 
 ## Analog measured value display
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pdAnalog_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pdAnalog_small.jpg)
 * 1 - Previous screen
 * 2 - **Device name** (serial number based, can be changed at any time)
 * 3 - Next screen
@@ -29,7 +29,7 @@ Color display (traffic light system) of the measured values.
 
 Alternatively, you can display the measured values ​​in text:
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgDigital_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgDigital_small.jpg)
 * 1 - Previous screen
 * 2 - **Device name** (serial number based, can be changed at any time)
 * 3 - Next screen
@@ -45,7 +45,7 @@ Alternatively, you can display the measured values ​​in text:
 ## History
 Chronological sequence of conductance (input/output) and water temperature.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgHistorie_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgHistorie_small.jpg)
 * 1 - Previous screen
 * 2 - **Device name** (serial number based, can be changed at any time)
 * 3 - Next screen
@@ -59,7 +59,7 @@ Chronological sequence of conductance (input/output) and water temperature.
 ## About
 Overview of the most important facts and settings. 
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgAbout_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgAbout_small.jpg)
 
 * 1 - Previous screen
 * 2 - **Device name** (serial number based, can be changed at any time)
