@@ -40,7 +40,7 @@ For **E.KO IONISER 1502 / 1503**: (the two **connections are reversed** here, co
 * Connect the hose with stepped grommet, which supplies the untreated water, to `K2 - water connection 2` and screw it on with the `C8 union nut for the stepped grommet`
 
 The next steps for **E.KO IONISER 1501 / 1502 / 1503** are the same:
-* Take the `M1 – measuring device Korrostop4.0` by the `K3 – handle and plug` it into the **E.KO IONISER** until you feel or hear the plug connections engage.
+* Take the `M1 – measuring device Korrostop4.0` by the `K6 – handle and plug` it into the **E.KO IONISER** until you feel or hear the plug connections engage.
 * If you want to connect to the `M1 – Korrostop4.0 measuring device` via LAN, plug your network cable plug into `K9.3 – network connector`. To connect to your local network, please consult your in-house IT expert. For cable routing, use a pair of pointed pliers to remove the predetermined breaking points of the prefabricated cable bushings on the `K9 – cover for extension plug` 
 * Insert the plug of the `M2 – power supply` unit into the `K6 – power connection socket` and then the `M2 – power supply unit` into the wall socket. Shortly after this, the screen becomes active. 
 * Assembly is completed. You can now continue with [Software und Einstellungen](Software-und-Einstellungen).
