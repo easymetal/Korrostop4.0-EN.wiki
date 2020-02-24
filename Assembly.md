@@ -68,7 +68,7 @@ To disconnect **Korrostop4.0** from the **E.KO IONISER** press the two **EASY qu
 * If you notice any malfunctions (e.g. water leakage, mechanical defects in the housing, etc.) do not continue to use Korrostop4.0 under any circumstances. You can continue to operate your machine with the components of the Connect connection kit until the Korrostop4.0 has been replaced.
 
 # Possible faults and causes:
-* `K4 touch screen` remains black: Check if the `K7.1 - operating display` is lit. If not, the measuring device has no current. Possible causes: The power outlet does not carry current (the voltage may not be within specification) or the 
+* `K5 touch screen` remains black: Check if the `K7.1 - operating display` is lit. If not, the measuring device has no current. Possible causes: The power outlet does not carry current (the voltage may not be within specification) or the 
 `M2 power supply unit` is defective. If neither is the case, the measuring device is defective and must be replaced. 
 Other possible causes: The `M2 power supply unit` of the `M1 Korrostop4.0 measuring device` was not plugged in properly. Insert the plug fully into the 'socket'.
 * Water leakage from `K1 water connection 1` or `K2 water connection 2`: the seal is not properly fitted or it is missing. The screw connection was not tightened firmly enough.
