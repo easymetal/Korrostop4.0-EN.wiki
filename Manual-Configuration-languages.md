@@ -2,7 +2,7 @@ Language selection option.
 
 > Please note that screens that are primarily used by technically skilled people are currently only available in English.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgSprachen_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgSprachen_small.jpg)
 
 * 1 - Previous screen - save or discard check and query
 * 2 - Selectable language
