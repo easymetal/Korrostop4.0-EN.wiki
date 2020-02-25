@@ -1,6 +1,6 @@
 A large number of parameters can be changed in the configuration. When leaving a range, a restart of the system is requested. Changed settings are only activated after the system is restarted.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgConfig_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgConfig_small.jpg)
 * 1 - Previous screen
 * 2 - **Device name** (serial number based, can be changed at any time)
 * 3 - Next screen
