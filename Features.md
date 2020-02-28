@@ -1,5 +1,5 @@
 
-# Physical properties _1)_
+# Physical specifications _1)_
 Property|Value
 -|-
 Dimensions _2)_|Width=**235mm**, height=**212mm**, depth=**125mm**
@@ -15,7 +15,7 @@ Max. water pressure|**6 bar** (_**Todo easymetal**_)
 > 1. : Storage and operation
 
 
-# Electrical connection data
+# Electrical connection
 Area|Property|Value
 -|-|-
 Plug-in power supply unit|Input voltage|**100V to 240V AC voltage** 
