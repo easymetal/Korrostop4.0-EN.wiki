@@ -109,7 +109,7 @@ Measurement information (display of all internally measured values)
 
 [To de directory](#directory)
 
-# Physical properties
+# Physical specifications
 
 Property|Value _1)_
 -|-
@@ -130,7 +130,7 @@ Maximum water pressure|**6 bar** (_**ToDo easymetal**_)
 
 [To de directory](#directory)
 
-# Electrical properties
+# Electrical specifications
 
 Area|Property|Value
 -|-|-
@@ -146,7 +146,7 @@ PLC connection|Max. current peak|**per channel** up to **30mA**
 
 [To de directory](#directory)
 
-# Connection properties
+# Connection specifications
 
 WLAN|Value
 -|-
