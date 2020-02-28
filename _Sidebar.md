@@ -52,7 +52,7 @@
 1. [USB serial](APPENDIX-USB-serial) _(under construction)_
 1. [Time zones](APPENDIX-Time-zones)
 
-#### [Versions](Versions) _(under construction)_
+#### [Versions](Versions)
 ---
 #### [IT manual](IT-manual) _(under construction)_
 ---
