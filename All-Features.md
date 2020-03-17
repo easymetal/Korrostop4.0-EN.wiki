@@ -8,9 +8,9 @@ Ongoing analysis of water quality is essential for **consistent product quality,
 * [Technical features](#technical-features)
     * [Hardware](#hardware) list
     * [Software](#software) list
-* [Physical properties](#physical-properties) Spezification of the physical values of _**Korrostop4.0**_
-* [Electrical properties](#electrical-properties) Spezification of the electrical values of _**Korrostop4.0**_
-* [Connection properties](#connection-properties) Spezification of WLAN, LAN, USB
+* [Physical specifications](#physical-specifications) Spezification of the physical values of _**Korrostop4.0**_
+* [Electrical specifications](#electrical-specifications) Spezification of the electrical values of _**Korrostop4.0**_
+* [Connection specifications](#connection-specifications) Spezification of WLAN, LAN, USB
 * [Measuring accuracy and measuring range](#measuring-accuracy-and-measuring-range) Spezification of the measuring range and maximum deviation
 * [Applications](#applications) Table of use cases with regard to data connection
 
