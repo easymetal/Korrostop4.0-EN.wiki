@@ -1,6 +1,6 @@
 # Input via touch screen or rotary encoder?
 
-Data can be entered via the **touch screen** (`K5 - touch screen` see [Delivered parts](Delivered-parts)) or the **rotary encoder** (`K7 - rotary encoder` see [Delivery parts](Delivery-parts)) . Both forms of input can be **combined**. When working with dirty hands or gloves, we recommend the rotary encoder or a touch pen.
+Data can be entered via the **touch screen** (`K5 - touch screen` see [Delivered parts](Delivered-parts)) or the **rotary encoder** (`K7 - rotary encoder` see [Delivery parts](Delivery-parts) . Both forms of input can be **combined**. When working with dirty hands or gloves, we recommend the rotary encoder or a touch pen.
 
 The **screen is robust**, but it can **be scratched by hard, sharp objects**. If you do not operate the screen with your fingers, we recommend using a touch pen or a slim but rounded object made of **soft plastic or wood**. It is possible to operate the screen with **gloves**, but it is not easy.
 
