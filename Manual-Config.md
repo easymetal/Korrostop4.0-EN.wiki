@@ -36,7 +36,7 @@ The screens `4.1 - Languages`,
 `4.15 - Info/calibrate`
 can only be accessed after successfully logging in, if the logged in user has the “Setup” role.
 
-Activation is no longer required for any of the following screens [see Data entry](Manual-Data-entry)
+Activation is no longer required for any of the following screens [see Data input](Manual-Data-input)
 When exiting the following screens, data is checked for validity. Errors are indicated and a request to save, discard or cancel is made.
 
 > **Korrostop4.0** can be used as delivered. However, it is strongly recommended that you always update to the latest version. All other settings are optional. Some settings affect your IT department. Please check with your IT department.
