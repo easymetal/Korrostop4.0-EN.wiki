@@ -11,7 +11,7 @@ The screen **reacts to pressure**. The rotary encoder can be turned in **both di
 
 You can switch to the **previous** or **next** screen using the **gray arrow symbols** at the top (![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/left.jpg) or ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/right.jpg)).
 
-By pressing on **white highlighted text**, you can switch to the **virtual keyboard**, see also [APPENDIX keyboards](APPENDIX-keyboards). You can enter **numbers** or **text** with the **virtual keyboard** and then return to the screen.
+By pressing on **white highlighted text**, you can switch to the **virtual keyboard**, see also [APPENDIX keyboards](APPENDIX-Virtual-keyboards). You can enter **numbers** or **text** with the **virtual keyboard** and then return to the screen.
 
 # Operation via rotary encoder
 You can switch between screens by **turning** the encoder. Depending on the **direction**, the **previous** or **next** screen will be selected.
