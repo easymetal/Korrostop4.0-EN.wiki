@@ -37,7 +37,7 @@ Existing device names will be changed automatically. An input validation was add
     1. When History was selected as start screen, sometimes no history was displayed.  
     1. Standalone mode: Date and time can now be changed over the GUI as local time (formally UTC was expected)
     1. Now date and time can’t be changed if SNTP Client (= Internet Date Time Service) is active.
-    1. Hardware Factory Reset is a new feature. Pressing then Key K10.3 - Taster für Service Personal for 10 Seconds will reset the configuration to factory defaults and restart the device. 
+    1. Hardware Factory Reset is a new feature. Pressing then Key `K10.3 - Taster für Service Personal` for 10 Seconds will reset the configuration to factory defaults and restart the device. 
     1. At the Setup Screen, 'Language', 'Restart', 'Internals' and 'Info Calibrate' can be selected without login.
     1. The network configuration was changed. WiFi will be switched off, if 'KS40DEMO' is configured. The Console is now activated as default.
 1. **Technical changes:**
@@ -56,7 +56,7 @@ Existing device names will be changed automatically. An input validation was add
     1. The pages are now optimized for mobile devices.
     1. Now user defined webpages are possible.
     1. WebClip Icon for iPhone ("apple-touch-icon.png") and icon Browsers ("favicon.ico") are added.
-    1. Cross Site using for REST services and SVG Images is now possible Response Header Access-Control-Allow-Origin: *, Access-Control-Expose-Headers: *, KS40V: SYS412003 and KS40DIP:... ). were added.  Now you can use these items in your own WEB Site. Because of the architecture of the System, there is no security issue.
+    1. Cross Site using for REST services and SVG Images is now possible Response Header `Access-Control-Allow-Origin: *`, `Access-Control-Expose-Headers: *`, `KS40V: SYS412003` and `KS40DIP:... )`. were added.  Now you can use these items in your own WEB Site. Because of the architecture of the System, there is no security issue.
 1. **REST Interfaces:**
     1. The SVG Images were improved. You can customize these images over URL parameter and use it in your own project.
     1. SVG images are available even if WEB Server is switched off. This is important for automatization.
