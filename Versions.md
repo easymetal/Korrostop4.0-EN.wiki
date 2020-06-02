@@ -2,6 +2,7 @@
 
 Version|Released|Brief information|From version
 -|-|-|-
+SYS412004|02.06.2020|Hotfix|SYS412003
 SYS412003|24.04.2020|Update version|SYS412002
 SYS412002|28.01.2020|First released version|SYS412001
 SYS412001|23.12.2019|Initial version - has not yet been released|\-\-\-
@@ -27,7 +28,16 @@ The screen is abbreviated in the versioning by **HMI** (for **H**uman **M**achin
 The documentation has only one major and one minor version number. The current version is **1.0**, and we reserve the right not to version minor changes such as typos or wording for easier understanding, because **GitHub** itself makes all changes transparent.
 
 ---
-## Details zu SYS412003
+
+## Details for SYS412004
+Solved issue: At some devices the Screen freezes after several hours.    
+**Duration**: Several minutes depending on your internet connection.
+
+[Back](#all-versions)
+
+---
+
+## Details for SYS412003
 Solved issues:
 1. **General:**
     1. Start problems of network, WEB Server and SNTP Client was solved. At some devices NET/WEB services didn’t start. We adapted the start function.
@@ -74,7 +84,7 @@ Existing device names will be changed automatically. An input validation was add
 [Back](#all-versions)
 ---
 
-## Details on SYS412002
+## Details for SYS412002
 First released version. Also see [All features](All-features).     
 **Duration**: Usually less than 3 minutes - depending on the speed of your internet connection.
 
@@ -82,7 +92,7 @@ First released version. Also see [All features](All-features).
 
 ---
 
-## Details zu SYS412001
+## Details for SYS412001
 Preliminary version for documentation. This version has not been released.
 
 [Back](#all-versions)
