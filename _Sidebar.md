@@ -36,7 +36,7 @@
 1. [Webserver](Manual-webserver) _(under construction)_
 1. [Rest server](Manual-rest-server) _(under construction)_
 1. [Rights system](Manual-rights-system) _(under construction)_
-1. [Console](Manual-Console) _(under construction)_
+1. [Console](Manual-Console)
 1. [PLC control](Manual-PLC-control) _(under construction)_
 1. [Process automation](Manual-process-automation) _(under construction)_
 1. [Network connection](Manual-network-connection) _(under construction)_
@@ -46,10 +46,10 @@
     1. [Numerical input](APPENDIX-Numerical-input)
     1. [Text input](APPENDIX-Text-input)
 1. [SD cards](APPENDIX-SD-cards)
-1. [Log data format](APPENDIX-Log-data-format) _(under construction)_
+1. [Log data format](APPENDIX-Log-data-format)
 1. [Language elements](APPENDIX-Language-elements) _(under construction)_
 1. [Console commands](APPENDIX-Console-commands) _(under construction)_
-1. [USB serial](APPENDIX-USB-serial) _(under construction)_
+1. [USB serial](APPENDIX-USB-serial)
 1. [Time zones](APPENDIX-Time-zones)
 
 #### [Versions](Versions)
