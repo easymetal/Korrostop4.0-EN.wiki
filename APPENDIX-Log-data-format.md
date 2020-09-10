@@ -1,4 +1,4 @@
-If a suitable, formatted SD card is inserted in _**Korrostop4.0**_,_**Korrostop4.0**_ regularly writes the measurement data to the SD card. The interval is adjustable. Errors are also logged. The data is written in CSV format.
+If a suitable, formatted SD card is inserted in _**Korrostop4.0**_ , _**Korrostop4.0**_ regularly writes the measurement data to the SD card. The interval is adjustable. Errors are also logged. The data is written in CSV format.
 
 Here is the structure of the log file.
 
