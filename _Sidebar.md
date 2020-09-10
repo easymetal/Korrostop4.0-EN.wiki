@@ -48,7 +48,6 @@
 1. [SD cards](APPENDIX-SD-cards)
 1. [Log data format](APPENDIX-Log-data-format)
 1. [Language elements](APPENDIX-Language-elements) _(under construction)_
-1. [Console commands](APPENDIX-Console-commands) _(under construction)_
 1. [USB serial](APPENDIX-USB-serial)
 1. [Time zones](APPENDIX-Time-zones)
 
