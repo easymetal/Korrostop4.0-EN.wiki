@@ -37,7 +37,7 @@
 1. [Rest server](Manual-rest-server) _(under construction)_
 1. [Rights system](Manual-rights-system) _(under construction)_
 1. [Console](Manual-Console)
-1. [PLC control](Manual-PLC-control) _(under construction)_
+1. [PLC control](Manual-PLC-control)
 1. [Process automation](Manual-process-automation) _(under construction)_
 1. [Network connection](Manual-network-connection) _(under construction)_
 
