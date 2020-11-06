@@ -27,7 +27,6 @@ There are 2 possibilities:
 * Establish a network connection (internet or local network - via your in-house IT) 
   * Configure STA/LAN to connect to the update server
 * Then download the data to the SD card and install it
-* The **Korrostop** must not be connected to other devices via USB during the update process.
 * Install
 * The data is automatically deleted from the SD card after the update.  
 * System reboots 2 times
@@ -37,6 +36,7 @@ There are 2 possibilities:
 * Prepare SD card 
   * Partition / format SD card
   * Download update from the internet, unzip and copy to the SD card
+* The **Korrostop** must not be connected to other devices via USB during the update process.
 * Install
 * The data is automatically deleted from the SD card after the update.  
 * System reboots 2 times
