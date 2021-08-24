@@ -8,4 +8,4 @@ Here, it can be _programmed_ when the PLC outputs are switched.
 * 4 - Function Channel 2: first line
 * 5 - Function Channel 2: second line (necessary to be able to show and enter longer text on the display)
 
-Further information on functions and language constructs may be found under [PLC control](Manual-PLC-control) and [Language elements](APPENDIX-Language elements)
+Further information on functions and language constructs may be found under [PLC control](Manual-PLC-control) and [Language elements](APPENDIX-Language-elements)
