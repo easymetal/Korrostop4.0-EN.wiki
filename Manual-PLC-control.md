@@ -203,6 +203,7 @@ Comparison:
 * `<=` Less than or Equal
 * `>=` Greater than  or Equal
 
+E.g.: `((1 < (5+3)) & (2>1)) | true` => `true`
 
 ### Other Bindings
 
