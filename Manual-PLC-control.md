@@ -149,7 +149,7 @@ For further information see [this chapter](https://github.com/easymetal/Korrosto
 
 **Possible parameters and operators:**
 
-Telemetry Parameters:
+***Telemetry Parameters***:
 
 * ` condin`  Conductance for incoming Water
 * ` condin_max_value`  Max Conductance for incoming Water
@@ -176,8 +176,25 @@ Telemetry Parameters:
 * ` plc2` Current Value of PLC Channel 2
 
 
-Operators:
+***Operators:***
 
+Math:
+* `+` Plus: `1+2` => `3`
+* `-` Minus: `3-1` => `2` 
+* `*` Multiply: `2*3` => `6`
+* `/` Divide: `7/2` => `3.5`
+* `%` Modulo (Rest of Division): `7%3` => `1`
+* `(` Parenthesis `)`: `(1+2)` => `3` 
+
+E.g.: `2+3*4` => `14`; `(2+3)*4` => `20`; 
+
+Boolean:
+
+* `!` Not: `!TRUE` => `FALSE`; `!FALSE` => `TRUE`; `!!TRUE` => `TRUE`;
+* `&` And: `TRUE&TRUE` => `TRUE`; `TRUE&FALSE` => `FALSE`; `FALSE&TRUE` => `FALSE`; `FALSE&FALSE` => `FALSE`; 
+* `|` Or: `TRUE|TRUE` => `TRUE`; `TRUE|FALSE` => `TRUE`; `FALSE|TRUE` => `TRUE`; `FALSE>|FALSE` => `FALSE`; 
+
+Comparison:
 
 * `=` Equal
 * `!=` Not Equal
@@ -185,6 +202,8 @@ Operators:
 * `>` Greater than
 * `<=` Less than or Equal
 * `>=` Greater than  or Equal
+
+
 
 ### Other Bindings
 
