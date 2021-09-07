@@ -57,8 +57,6 @@ For more power, you will find this example useful.
 
 You also will find small modules called break out boards, that will do an excellent job for a small price.
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-EN/master/Images/KS40_PLC_MOD.jpg)
-
 ### The easymetal internal training board
 
 This is the schematic for our internal test and training board. There are some diodes and relays for testing and training. It has the look of a tiny traffic light.
