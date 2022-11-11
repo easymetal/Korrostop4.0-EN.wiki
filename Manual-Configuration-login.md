@@ -2,7 +2,7 @@ Login to the device.
 
 > Settings under [Config](Manual-Config) are usually only possible when the logged-in user has the **Setup** role.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgLogin_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2020%20-%20github.png)
 
 * 1 - Previous screen (no login takes place here)
 * 2 - User name (upper / lower case is important!)
