@@ -20,7 +20,7 @@
 
 3 - Quick time zone selection takes you to the selection of the most important time zones:
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgTimezoneSelect_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2013%20-%20github.png)
 * 1 - Previous screen without transferring data
 * 2 - Consecutive number
 * 3 - Time zone (as indication or listing of cities)
