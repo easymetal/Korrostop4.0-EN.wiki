@@ -1,6 +1,6 @@
 This screen is designed primarily for verification by support staff.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2021%20-github.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2023%20-%20github.png)
 
 * 1 - Previous screen
 * 2 - Measured data for conductivity sensor 1
