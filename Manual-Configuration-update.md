@@ -45,7 +45,7 @@ There are 2 possibilities:
 
 ## Starting situation
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgUpdate0_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
 * 1 - Previous screen
 * 2 - Setting for a company specific update server and WEB path. (Only after coordination and provision by your in-house IT)
 * 3 - Save the above settings
