@@ -7,7 +7,7 @@ Connection to the network offers the following advantages:
 
 > Please note that network configurations can only be carried out in consultation with your IT or network administrator.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgNetwork_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2012%20-%20github.png)
 * 1 - Previous screen
 * 2 - (De)activate the wired network (LAN)
 * 3 - LAN configuration
