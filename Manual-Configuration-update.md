@@ -71,8 +71,8 @@ After '4 - Start Download', the following appears - Please wait until the downlo
 Now the system is ready for installation:
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgUpdate2_small.jpg)
-* 1 - The update on the SD card is SYS202002
-* 2 - The update on the internet is SYS202002
+* 1 - The update on the SD card is SYS202005
+* 2 - The update on the internet is SYS202005
 * 3 - Start installation
 
 After '3 - Start installation', the following screen appears (similar to the boot screen, but with different information):
