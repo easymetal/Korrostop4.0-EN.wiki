@@ -1,6 +1,6 @@
 Here, it can be _programmed_ when the PLC outputs are switched.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgPLC_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2017%20-%20github.png)
 
 * 1 - Previous screen
 * 2 - Function Channel 1: first line
