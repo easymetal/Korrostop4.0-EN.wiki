@@ -1,4 +1,4 @@
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgAbout_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%205%20-%20github.png)
 
 Overview of the most important facts and settings. Telemetry data is not displayed.
 
