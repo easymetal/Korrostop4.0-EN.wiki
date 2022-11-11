@@ -2,7 +2,7 @@
 
 > The same screen is used at startup and for configuration. Time and date cannot be adjusted in the configuration screen.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgDateTime_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%201%20-%20github.png)
 * 1 - Previous screen
 * 2 - Time zone can be entered. See also [Time zones](APPENDIX-Time-zones)
 * 3 - Quick time zone selection - see below
