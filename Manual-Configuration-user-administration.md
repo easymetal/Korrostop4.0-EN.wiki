@@ -2,7 +2,7 @@ Up to 6 users with 3 different roles (Admin, Setup and Console) can be managed. 
 
 > This screen is only visible for logged in users with the Admin role.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgUser_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2016%20github.png)
 * 1 - Previous screen
 * 2 - User name: unique and at least 4 characters long
 * 3 - Password: unique and at least 4 characters long
