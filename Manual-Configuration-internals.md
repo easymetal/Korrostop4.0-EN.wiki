@@ -1,6 +1,6 @@
 Various internal system information. This screen is used for system verification and troubleshooting by support staff.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgInternals_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2021%20-github.jpg)
 * 1 - Previous screen
 * 2 - Switching between different information
 * 3 - Numbered list of information
