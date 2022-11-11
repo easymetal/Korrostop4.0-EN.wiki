@@ -4,7 +4,7 @@ _**Korrostop4.0**_ displays the measured values in color. The threshold values f
 
 > If a measured value should not pass through all 5 colors, you can use threshold values that can never be reached (such as negative conductance values). The values must always be greater than or equal to the previous value from left to right.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgAlarm_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2022%20-%20github.png)
 
 * 1 - Previous screen
 * 2 - Red til: See note above
