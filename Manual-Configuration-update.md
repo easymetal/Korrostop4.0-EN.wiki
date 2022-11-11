@@ -77,7 +77,7 @@ Now the system is ready for installation:
 
 After '3 - Start installation', the following screen appears (similar to the boot screen, but with different information):
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgUpdate3_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page0.PNG)
 
 The regular boot screen follows.
 ### The installation is now complete!
