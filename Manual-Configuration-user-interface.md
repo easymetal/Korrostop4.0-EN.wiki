@@ -1,6 +1,6 @@
 Settings for display and user behavior.
 
-![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgGUI_small.jpg)
+![Picture](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2011%20-%20github.png)
 
 * 1 - Previous screen: Go back and save
 * 2 - Start screen: Screen after boot process
