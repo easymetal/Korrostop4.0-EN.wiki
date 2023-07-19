@@ -15,7 +15,8 @@ _**Korrostop4.0**_ displays the measured values in color. The threshold values f
 * 7 - All threshold values for conductivity at the output
 * 8 - All threshold values for the E.KO IONISER water quality
 * 9 - All threshold values for water temperature
-* 10 - All threshold values for water temperature
-* 11 - Determines whether individual elements on the data screens should flash in the case of invalid measurement data.
+* 10 - All threshold values for flow
+* 11 - All threshold values for water temperature
+* 12 - Determines whether individual elements on the data screens should flash in the case of invalid measurement data.
 
 > These values are optimized for EDM machines upon delivery. The values can be adjusted for other applications at any time.
