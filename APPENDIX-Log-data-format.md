@@ -1,5 +1,10 @@
 If a suitable, formatted SD card is inserted in _**Korrostop4.0**_ , _**Korrostop4.0**_ regularly writes the measurement data to the SD card. The interval is adjustable. Errors are also logged. The data is written in CSV format.
 
+Here is a tutorial on how to convert the LOG data using MS Excel
+
+Downloads/LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf
+
+
 Here is the structure of the log file.
 
 Position	|Name	        |Data Type	|Units	        |Description
