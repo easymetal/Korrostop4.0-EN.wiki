@@ -2,7 +2,7 @@ If a suitable, formatted SD card is inserted in _**Korrostop4.0**_ , _**Korrosto
 
 Here is a tutorial on how to convert the LOG data using MS Excel
 
-[LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf](https://github.com/easymetal/Korrostop4.0-EN/Downloads/LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf)
+[LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Downloads/LOG%20DATEN%20CONVERTIEREN%20mit%20MS%20ECXEL%20EN.pdf)
 
 
 Here is the structure of the log file.
