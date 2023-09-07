@@ -4,6 +4,8 @@ Here is a tutorial on how to convert the LOG data using MS Excel
 
 Downloads/LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf
 
+[LOG DATEN CONVERTIEREN mit MS ECXEL EN.pdf]
+
 
 Here is the structure of the log file.
 
