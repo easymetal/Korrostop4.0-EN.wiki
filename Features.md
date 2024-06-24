@@ -7,7 +7,7 @@ Material|**ABS, glass fiber reinforced** _3)_
 Storage temperature|**5°C** to **70°C**
 Operating temperature|**5°C** to **50°C**
 Air humidity _4)_|**10%** to **90%** relative air humidity
-Max. measurable flow|**0 L/min** to **25 L/min**
+Max. measurable flow|**2 L/min** to **40 L/min**
 Max. water pressure|**6 bar** (_**Todo easymetal**_)
 > 1. : Please note that the limiting factors are not defined by **Korrostop4.0** but by your EDM machine and the **E.KO IONISER** or its operating!
 > 1. : without connections
